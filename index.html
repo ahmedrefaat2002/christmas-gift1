@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#061b20" />
+  <title>For Victoria — A Christmas Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loading"><div class="loader-tree">✦</div><p>Wrapping a little Christmas magic…</p></div>
+  <div class="top-note"><span>VOYAGE 2026</span><b>•</b>NIZHNY NOVGOROD</div>
+  <div id="scene"></div>
+  <div class="vignette"></div>
+  <div class="big-heart" aria-hidden="true">♥</div>
+  <main class="intro">
+    <p class="eyebrow">A letter written across the distance</p>
+    <h1><small>For</small> <span>Victoria</span></h1>
+    <p class="subtitle">This Christmas, every light is carrying a little piece of my heart to you.</p>
+    <button id="openLetter" class="gold-button">Open your Christmas letter <span>✦</span></button>
+    <p class="scroll-hint">DRAG TO LOOK AROUND · SCROLL TO EXPLORE</p>
+  </main>
+
+  <section id="letterModal" class="letter-modal" aria-hidden="true">
+    <div class="letter-card">
+      <button id="closeLetter" class="close-button" aria-label="Close">×</button>
+      <p class="letter-kicker">December 2026 · From my heart to yours</p>
+      <h2>My Dearest <em>Victoria</em>,</h2>
+      <div class="letter-rule"></div>
+      <p class="letter-body">
+        <strong>Merry Christmas, my love. ❤️</strong><br><br>
+        If I could make one wish tonight, it wouldn't be for presents, snow, or even a perfect Christmas. It would be to have you beside me.<br><br>
+        I imagine us walking together through the beautiful snowy streets of Nizhny Novgorod, your hand in mine, the Christmas lights shining above us, and the snow gently falling around us. I imagine looking at you and realizing that, somehow, the most beautiful thing about this winter isn't the snow or the lights — it's you.<br><br>
+        Distance may separate our hands, but it will never change the place you have in my heart. I wish I could hold you close, kiss your forehead, keep you warm, and whisper how much I love you while the whole world celebrates around us.<br><br>
+        You are my favorite thought in the morning, my sweetest dream at night, and the person who makes ordinary days feel magical.<br><br>
+        And if Santa asked me what I wanted this Christmas, I wouldn't give him a long list. I'd simply say:<br><br>
+        <strong class="letter-wish">“Please, let me spend more Christmases with her. Let me turn all these imagined moments into real memories.”</strong><br><br>
+        Until the day we can celebrate together, imagine that one of those Christmas lights is carrying a little piece of my heart to you.<br><br>
+        I love you, Victoria. More than these words could ever explain.<br><br>
+        <strong>Merry Christmas, my beautiful girl.</strong>
+      </p>
+      <p class="signature">Forever yours,<br>Ahmed <span>❤️😍</span></p>
+    </div>
+  </section>
+
+  <div class="bottom-controls">
+    <button id="musicButton" class="glass-button" aria-label="Play or pause the Christmas carol">♫ <span>Play Christmas carol</span></button>
+    <button id="cameraButton" class="glass-button">◎ <span>Change view</span></button>
+  </div>
+  <div class="photo-caption">Two photos. One little winter universe.</div>
+  <div id="songPanel" class="song-panel open" aria-label="Christmas carol player">
+    <p class="song-title">We Wish You a Merry Christmas</p>
+    <p id="songStatus" class="song-note">Local bell arrangement · sound starts after your first tap.</p>
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
